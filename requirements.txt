@@ -1,0 +1,7 @@
+google-adk
+starlette
+uvicorn
+httpx
+python-dotenv
+pydantic
+fastapi
